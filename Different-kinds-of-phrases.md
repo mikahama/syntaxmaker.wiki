@@ -18,9 +18,9 @@ To add the newly created adposition phrase to a verb phrase, use _add_advlp_to_v
 
 
 # Copula
-You need a special kind of verb phrase for copula. Currently, you can only form phrases that are type X is Y with the verb _olla_. I.e. not phrases like X has Y or there is X. _create_copula_phrase(predicative_case="Nom")_
+You need a special kind of verb phrase for copula. Currently, you can only form phrases that are type X is Y with the verb _olla_. I.e. not phrases like X has Y or there is X. _create_copula_phrase(**predicative_case**="Nom")_
 
 
 # Verb phrases
-Take a look at 
-create_verb_pharse(head)
+Take a look at [Creating a sentence, the basics](https://github.com/mikahama/syntaxmaker/wiki/Creating-a-sentence,-the-basics)
+_create_verb_pharse(**head**)_
