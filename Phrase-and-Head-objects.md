@@ -10,3 +10,8 @@ When a phrase is created, a Phrase object is instantiated. This object has the f
 4. _agreement_ as in `grammar.json`. Affects on the head words morphology.  { "subject": ["PERS", "NUM"]}
 5. _governance_ added in runtime for verb phrases and adposition phrases according to word specific rules. {"dir_object": {"CASE": "Gen"}, "indir_object": {"CASE": "All"}}
 6. _morphology_ additional rules that can be specified when creating a phrase
+
+#Head object
+This object stores a lemmatized word form. It has the following variables:
+1. _lemma_ a string containing the word. This may also be None if you need to create phrases that will not be printed such as with pro drop.
+2. _pos_ "part-of-speech" used to get the correct inflection from Omorfi.
