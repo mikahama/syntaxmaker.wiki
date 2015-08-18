@@ -17,7 +17,7 @@ For instance: "näen taulun" -> "en näe taulua"
 _turn_vp_into_prefect(**vp**)_
 For instance: "kone sammuu" -> "kone on sammunut"
 
-#´Mood and tense:
+# Mood and tense:
 _set_vp_mood_and_tense(**vp**, **mood**, **tense**)_. The possible moods are "INDV", ("IMPV", "OPT"), "COND" and "POTN". And tenses "PRESENT" and "PAST".
 
 # Forming a question
