@@ -13,5 +13,6 @@ When a phrase is created, a Phrase object is instantiated. This object has the f
 
 #Head object
 This object stores a lemmatized word form. It has the following variables:
+
 1. _lemma_ a string containing the word. This may also be None if you need to create phrases that will not be printed such as with pro drop.
 2. _pos_ "part-of-speech" used to get the correct inflection from Omorfi.
