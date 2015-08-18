@@ -5,19 +5,21 @@ Creating a verb phrase gives you just a boring prototypical verb phrase. However
 # Adding another verb
 You can add "an auxiliary verb" to a verb phrase easily with the method _add_auxiliary_verb_to_vp(**vp**, **aux**)_. Here **aux** is one of the verbs (as string) that are listed in `syntax_maker.auxiliary_verbs`. Let's say that you have a _vp_ that outputs _syön ruokaa_. Calling add_auxiliary_verb_to_vp(vp, "voida") would modify the output of the _vp_ to _voin syödä ruokaa_.
 
-#The passive voice
+# The passive voice
 The passive voice is achieved by _turn_vp_into_passive(**vp**)_.
 For instance: "poika juoksee kotiin" -> "juostaan kotiin"
 
-#No means no. Forming a negation
+# No means no. Forming a negation
 Use _negate_verb_pharse(**vp**)_
 For instance: "näen taulun" -> "en näe taulua"
 
-#The prefect
+# The prefect
 _turn_vp_into_prefect(**vp**)_
 For instance: "kone sammuu" -> "kone on sammunut"
 
-#Mood and tense:
-_set_vp_mood_and_tense(**vp**, **mood**, **tense**)_
+#´Mood and tense:
+_set_vp_mood_and_tense(**vp**, **mood**, **tense**)_. The possible moods are "INDV", ("IMPV", "OPT"), "COND" and "POTN". And tenses "PRESENT" and "PAST".
 
-turn_vp_into_question(vp)
+# Forming a question
+_turn_vp_into_question(vp)_ forms a simple yes or no question.
+For instance: "syöt pizzaa" -> "syötkö pizzaa"
