@@ -16,8 +16,11 @@ For example:
 
 To add the newly created adposition phrase to a verb phrase, use _add_advlp_to_vp(**vp**, **advlp**)_. Where **advlp** is the adposition phrase.
 
-create_copula_phrase(predicative_case="Nom")
+
+# Copula
+You need a special kind of verb phrase for copula. Currently, you can only form phrases that are type X is Y with the verb _olla_. I.e. not phrases like X has Y or there is X. _create_copula_phrase(predicative_case="Nom")_
 
 
-
+# Verb phrases
+Take a look at 
 create_verb_pharse(head)
