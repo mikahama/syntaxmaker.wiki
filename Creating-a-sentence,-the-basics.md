@@ -8,6 +8,7 @@ Syntax_maker is a script that tries to create syntactically correct Finnish sent
 Everything starts with a verb. To start a new sentece, call `create_verb_pharse` with the desired verb. This will select the correct verb phrase template in `grammar.json` based on what is known about the verb's valency. E.g. for the verb *sammua* VP1 is chosen and for the verb *nuolla* VP2 gets selected. If you need to create sentences with the copula, use `create_copula_phrase`.
 
 Example:
+
     from syntaxmaker.syntax_maker import *
     vp = create_verb_pharse("uneksia")
 
