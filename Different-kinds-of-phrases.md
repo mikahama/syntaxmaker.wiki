@@ -22,5 +22,5 @@ You need a special kind of verb phrase for copula. Currently, you can only form 
 
 
 # Verb phrases
-Take a look at [Creating a sentence, the basics](https://github.com/mikahama/syntaxmaker/wiki/Creating-a-sentence,-the-basics)
+Take a look at [Creating a sentence, the basics](https://github.com/DiscoveryGroup/syntaxmaker/wiki/Creating-a-sentence,-the-basics)
 _create_verb_pharse(**head**)_
