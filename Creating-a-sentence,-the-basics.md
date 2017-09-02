@@ -1,7 +1,7 @@
 Creating a sentence
 ============
 
-Syntax_maker is a script that tries to create syntactically correct Finnish sentences based on `grammar.json`.
+Syntax maker is a tool that creates syntactically correct Finnish sentences based on `grammar.json`.
 
 ## Creating a sentence ##
 
