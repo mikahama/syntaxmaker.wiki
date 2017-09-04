@@ -1,7 +1,7 @@
 Syntax maker
 ============
 
-A tool for generating Finnish.
+The tool for generating Finnish.
 
 # Requirements
 1. This tool requires Omorfi, you can download the correct binary version from [http://mikakalevi.com/omorfi](http://mikakalevi.com/omorfi)
