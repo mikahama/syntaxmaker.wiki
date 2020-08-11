@@ -23,7 +23,7 @@ Let's add a subject and an object to our verb phrase:
 
 We can get a string representation of the sentence:
 
-    >>>print vp.to_string()
+    >>>print(str(vp))
     rantaleijonat uneksivat aalloista
 
 Furthermore, we can add an adjective to define one of our noun phrases by creating an adjective phrase with `create_phrase("AP", adjective)`. An adverb can be added to the adjective phrase when we create an adverb phrase `create_phrase("AdvP", adverb)`.
@@ -39,5 +39,5 @@ And an adverb to the adjective phrase:
 
 The new string representation of the sentence will thus be:
 
-    >>>print vp.to_string()
+    >>>print(str(vp))
     rantaleijonat uneksivat erittäin korkeista aalloista
