@@ -11,7 +11,7 @@ For example:
 
     np = create_phrase("NP", "kissa")
     pp = create_adposition_phrase("ilman", np)
-    print pp.to_string()
+    print(str(pp))
     >>> ilman kissaa
 
 To add the newly created adposition phrase to a verb phrase, use _add_advlp_to_vp(**vp**, **advlp**)_. Where **advlp** is the adposition phrase.
