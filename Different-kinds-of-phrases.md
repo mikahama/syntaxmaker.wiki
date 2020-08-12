@@ -16,7 +16,7 @@ It is possible to create an adjective/adverb phrase also by running the followin
     ap = create_adjective_phrase("hieno", degree="Comp") #hienompi
     adv = create_adverb_phrase("yleinen", degree="Comp") #yleisempi
 
-*degree* can be used to specify whether the adjective should be in comparative (*Comp*) or superlative (*Superl*).
+*degree* can be used to specify whether the adjective/adverb should be in comparative (*Comp*) or superlative (*Superl*).
 
 # Adposition phrases
 
