@@ -6,7 +6,7 @@ For most of the phrase types, you can just use _create_phrase(**name**, **head**
 
      from syntaxmaker.syntax_maker import *
      np1 = create_phrase("NP", "kissa", morphology={"PERS": "3", "NUM": "SG"}) #kissa
-     np2 = create_phrase("NP", "kissa", morphology={"PERS": "3", "NUM": "SG"}) #kissat
+     np2 = create_phrase("NP", "kissa", morphology={"PERS": "3", "NUM": "PL"}) #kissat
 
 # Adjective phrases
 
