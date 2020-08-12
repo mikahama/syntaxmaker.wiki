@@ -4,7 +4,19 @@ Phrases
 # NP, AP, AdvP...
 For most of the phrase types, you can just use _create_phrase(**name**, **head**, **morphology**={})_ which creates a new phrase based on the **name** parameter and `grammar.json`. For example if _name="NP"_, a noun phrase is created. **Head** is the desired word in lemmatized form. And the optional parameter **morphology** can be used to force certain morphological features. such as plural or a certain case.
 
+# Adjective phrases
+
+It is possible to create an adjective phrase also by running the following
+
+     from syntaxmaker.syntax_maker import *
+     ap = create_adjective_phrase("hieno", degree="Comp")
+     print(ap)
+     >>"hienompi"
+
+*degree* can be used to specify whether the adjective should be in comparative (*Comp*) or superlative (*Superl*)
+.
 # Adposition phrases
+
 _create_adposition_phrase(**adposition**, **np**)_ selects automatically the correct phrase type (preposition or postposition phrase) based on the given adposition. The **np** parameter defines the noun phrase used with the given adposition
 
 For example:
