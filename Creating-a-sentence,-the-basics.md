@@ -5,7 +5,7 @@ Syntax maker is a tool that creates syntactically correct Finnish sentences base
 
 ## Creating a sentence ##
 
-Everything starts with a verb. To start a new sentece, call `create_verb_pharse` with the desired verb. This will select the correct verb phrase template in `grammar.json` based on what is known about the verb's valency. E.g. for the verb *sammua* VP1 is chosen and for the verb *nuolla* VP2 gets selected. If you need to create sentences with the copula, use `create_copula_phrase`.
+Everything starts with a verb. To start a new sentece, call `create_verb_pharse` with the desired verb. This will select the correct verb phrase template in [`grammar.json`](https://github.com/mikahama/syntaxmaker/blob/master/syntaxmaker/grammar.json) based on what is known about the verb's valency. E.g. for the verb *sammua* VP1 is chosen and for the verb *nuolla* VP2 gets selected. If you need to create sentences with the copula, use `create_copula_phrase`.
 
 Example:
 
@@ -23,8 +23,8 @@ Let's add a subject and an object to our verb phrase:
 
 We can get a string representation of the sentence:
 
-    >>>print(str(vp))
-    rantaleijonat uneksivat aalloista
+    print(vp)
+    >> rantaleijonat uneksivat aalloista
 
 Furthermore, we can add an adjective to define one of our noun phrases by creating an adjective phrase with `create_phrase("AP", adjective)`. An adverb can be added to the adjective phrase when we create an adverb phrase `create_phrase("AdvP", adverb)`.
 
@@ -39,5 +39,5 @@ And an adverb to the adjective phrase:
 
 The new string representation of the sentence will thus be:
 
-    >>>print(str(vp))
-    rantaleijonat uneksivat erittäin korkeista aalloista
+    print(vp)
+    >> rantaleijonat uneksivat erittäin korkeista aalloista
