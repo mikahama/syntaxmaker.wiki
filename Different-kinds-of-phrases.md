@@ -35,6 +35,14 @@ To add the newly created adposition phrase to a verb phrase, use _add_advlp_to_v
 # Copula
 You need a special kind of verb phrase for copula. Currently, you can only form phrases that are type X is Y with the verb _olla_. I.e. not phrases like X has Y or there is X. _create_copula_phrase(**predicative_case**="Nom")_
 
+    vp = create_copula_phrase()
+    subject = create_phrase("NP", "koira", {u"PERS": "3", u"NUM": "SG"})
+    predicative = create_phrase("NP", "eläin")
+    vp.components["subject"] = subject
+    vp.components["predicative"] = predicative
+    print(vp)
+    >> koira on eläin
+
 
 # Verb phrases
 Take a look at [Creating a sentence, the basics](https://github.com/DiscoveryGroup/syntaxmaker/wiki/Creating-a-sentence,-the-basics)
