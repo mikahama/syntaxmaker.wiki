@@ -4,6 +4,10 @@ Phrases
 # NP, AP, AdvP...
 For most of the phrase types, you can just use _create_phrase(**name**, **head**, **morphology**={})_ which creates a new phrase based on the **name** parameter and [`grammar.json`](https://github.com/mikahama/syntaxmaker/blob/master/syntaxmaker/grammar.json). For example if _name="NP"_, a noun phrase is created. **Head** is the desired word in lemmatized form. And the optional parameter **morphology** can be used to force certain morphological features. such as plural or a certain case.
 
+     from syntaxmaker.syntax_maker import *
+     np1 = create_phrase("NP", "kissa", morphology={"PERS": "3", "NUM": "SG"}) #kissa
+     np2 = create_phrase("NP", "kissa", morphology={"PERS": "3", "NUM": "SG"}) #kissat
+
 # Adjective phrases
 
 It is possible to create an adjective phrase also by running the following
