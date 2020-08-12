@@ -8,15 +8,16 @@ For most of the phrase types, you can just use _create_phrase(**name**, **head**
      np1 = create_phrase("NP", "kissa", morphology={"PERS": "3", "NUM": "SG"}) #kissa
      np2 = create_phrase("NP", "kissa", morphology={"PERS": "3", "NUM": "PL"}) #kissat
 
-# Adjective phrases
+# Adjective and adverb phrases
 
-It is possible to create an adjective phrase also by running the following
+It is possible to create an adjective/adverb phrase also by running the following
 
-     from syntaxmaker.syntax_maker import *
-     ap = create_adjective_phrase("hieno", degree="Comp") #hienompi
+    from syntaxmaker.syntax_maker import *
+    ap = create_adjective_phrase("hieno", degree="Comp") #hienompi
+    adv = create_adverb_phrase("yleinen", degree="Comp") #yleisempi
 
-*degree* can be used to specify whether the adjective should be in comparative (*Comp*) or superlative (*Superl*)
-.
+*degree* can be used to specify whether the adjective should be in comparative (*Comp*) or superlative (*Superl*).
+
 # Adposition phrases
 
 _create_adposition_phrase(**adposition**, **np**)_ selects automatically the correct phrase type (preposition or postposition phrase) based on the given adposition. The **np** parameter defines the noun phrase used with the given adposition
