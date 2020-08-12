@@ -7,5 +7,5 @@ Syntax maker can automatically pick the right case for place names when you use 
     predicative = create_phrase("NP", "Venäjä")
     vp.components["subject"] = subject
     add_advlp_to_vp(vp, predicative, place_type="in")
-    print(str(vp))
+    print(vp)
     >>koira on Venäjällä
