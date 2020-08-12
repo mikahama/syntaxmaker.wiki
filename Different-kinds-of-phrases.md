@@ -10,7 +10,6 @@ It is possible to create an adjective phrase also by running the following
 
      from syntaxmaker.syntax_maker import *
      ap = create_adjective_phrase("hieno", degree="Comp")
-     print(ap)
      >>"hienompi"
 
 *degree* can be used to specify whether the adjective should be in comparative (*Comp*) or superlative (*Superl*)
