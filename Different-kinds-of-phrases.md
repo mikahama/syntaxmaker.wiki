@@ -47,3 +47,13 @@ You need a special kind of verb phrase for copula. Currently, you can only form 
 # Verb phrases
 Take a look at [Creating a sentence, the basics](https://github.com/DiscoveryGroup/syntaxmaker/wiki/Creating-a-sentence,-the-basics)
 _create_verb_pharse(**head**)_
+
+    vp = create_verb_pharse("uneksia")
+    subject = create_phrase("NP", "rantaleijona", {u"PERS": "3", u"NUM": "PL"})
+    dobject = create_phrase("NP", "aalto", {u"PERS": "3", u"NUM": "PL"})
+    dobject.components["attribute"] = create_phrase("AP", "korkea")
+    dobject.components["attribute"].components["attribute"] = create_phrase("AdvP", "erittäin")
+    vp.components["subject"] = subject
+    vp.components["dir_object"] = dobject
+    print(vp)
+    >> rantaleijonat uneksivat erittäin korkeista aalloista
