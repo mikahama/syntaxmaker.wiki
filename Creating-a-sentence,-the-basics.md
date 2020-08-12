@@ -1,7 +1,7 @@
 Creating a sentence
 ============
 
-Syntax maker is a tool that creates syntactically correct Finnish sentences based on `grammar.json`.
+Syntax maker is a tool that creates syntactically correct Finnish sentences based on [`grammar.json`](https://github.com/mikahama/syntaxmaker/blob/master/syntaxmaker/grammar.json).
 
 ## Creating a sentence ##
 
